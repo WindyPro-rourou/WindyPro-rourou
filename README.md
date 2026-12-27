@@ -1,29 +1,27 @@
-# Zongxuan Liang（梁宗炫）
+<div align="center">
 
-High school student at **Guangdong Experimental High School Shenzhen School** (广东实验中学深圳学校), Shenzhen, China.
+# WindyPro
 
-**Academic email:** [windypro867@gmail.com](mailto:windypro867@gmail.com)
+**Machine Learning · Efficient Inference · Learning Theory**
 
-## About
+*Exploring the relationship between model structure, expressive power, and computational cost.*
 
-I am interested in the mathematical foundations of machine learning and efficient language model inference. My current focus is on Transformer architectures, attention mechanisms, and their trade-offs between expressive power and computational or memory resources.
-
-## Research interests
-
-- **Multi-head attention:** How attention-head structure affects the functions a model can represent.
-- **KV cache optimization:** How to reduce the memory cost of autoregressive inference while preserving useful information.
-- **Learning theory:** Representation, approximation, and resource-constrained learning, with an emphasis on rigorous assumptions and reproducible empirical evidence.
-
-## Education
-
-**Guangdong Experimental High School Shenzhen School** — High school education, Shenzhen, Guangdong, China.
-
-I work to formulate precise research questions, examine related work, and distinguish mathematical limitations from practical training and inference constraints. This academic profile will be updated as my research develops.
+</div>
 
 ---
 
-## 中文简介
+### Research focus
 
-我是广东实验中学深圳学校的高中学生梁宗炫，主要关注机器学习理论、Transformer 多头注意力机制及 KV Cache 优化，希望结合数学分析与可复现的实验探索模型表达能力与计算、存储成本之间的关系。
+| Area | What I am exploring |
+| :--- | :--- |
+| **Attention architectures** | How structural choices shape what a model can represent. |
+| **KV cache efficiency** | How to reduce memory use while preserving model behavior. |
+| **Theory & experiments** | Connecting rigorous mathematical analysis with reproducible, controlled experiments. |
 
-学术联系邮箱：[windypro867@gmail.com](mailto:windypro867@gmail.com)
+### Beyond research
+
+I enjoy building tools and learning systems, and exploring how mathematical ideas can become practical software.
+
+---
+
+<sub>Research is ongoing. Public repositories contain only material intended for release.</sub>
